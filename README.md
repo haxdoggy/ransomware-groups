@@ -46,148 +46,149 @@ This content is provided solely for security researchers, IT professionals, and 
 The addresses are not clickable, so that nobody opens one by mistake.
 
 <!-- list:start -->
-163 leak sites from 138 groups, updated 2026-12-25.
+163 leak sites from 139 groups, updated 2026-12-26.
 
 | Group | Last seen | Leak site |
 | --- | --- | --- |
-| [2027 dataleaks](https://www.ransomlook.io/group/2027%20dataleaks) | 2026-12-25 | `http://io5eso7g5lblpq5jq5qyfsqvt45s7t3hsvw2k3wj7rm6ftekn6fadgqd.onion/` |
-| [3am](https://www.ransomlook.io/group/3am) | 2026-12-25 | `http://threeamkelxicjsaf2czjyz2lc4q3ngqkxhhlexyfcp2o6raw4rphyad.onion/` |
-| [abyss-data](https://www.ransomlook.io/group/abyss-data) | 2026-12-25 | `http://3ev4metjirohtdpshsqlkrqcmxq6zu3d7obrdhglpy5jpbr7whmlfgqd.onion/` |
-| [ailock](https://www.ransomlook.io/group/ailock) | 2026-12-25 | `http://dhnsppqjaaa22lsqxl2tfhji4ca43743kubltnodvsft3hkvai77p6ad.onion/` |
+| [2027 dataleaks](https://www.ransomlook.io/group/2027%20dataleaks) | 2026-12-26 | `http://io5eso7g5lblpq5jq5qyfsqvt45s7t3hsvw2k3wj7rm6ftekn6fadgqd.onion/` |
+| [3am](https://www.ransomlook.io/group/3am) | 2026-12-26 | `http://threeamkelxicjsaf2czjyz2lc4q3ngqkxhhlexyfcp2o6raw4rphyad.onion/` |
+| [abyss-data](https://www.ransomlook.io/group/abyss-data) | 2026-12-26 | `http://3ev4metjirohtdpshsqlkrqcmxq6zu3d7obrdhglpy5jpbr7whmlfgqd.onion/` |
+| [ailock](https://www.ransomlook.io/group/ailock) | 2026-12-26 | `http://dhnsppqjaaa22lsqxl2tfhji4ca43743kubltnodvsft3hkvai77p6ad.onion/` |
 | [akira](https://www.ransomlook.io/group/akira) | 2026-12-21 | `https://akiral2iz6a7qgd3ayp3l6yub7xx2uep76idk3u2kollpj5z3z636bad.onion/` |
-| [alduin](https://www.ransomlook.io/group/alduin) | 2026-12-25 | `http://lamz34cyea25fkfqhn5533gg4ghmf2jwardzhwb4qs453syjy46o3xyd.onion/` |
-| [ammit](https://www.ransomlook.io/group/ammit) | 2026-12-25 | `http://ammitrdsqwbiql5ac2gcvgfrliwnt5tvdlorymzhiumdhspdlkm2bgyd.onion/` |
-| [anubis](https://www.ransomlook.io/group/anubis) | 2026-12-25 | `http://anubisyfkh5rixydjpoo3jqucauajz2juybrbtuglcppjj2y3eg3y6ad.onion/`<br>`http://om6q4a6cyipxvt7ioudxt24cw4oqu4yodmqzl25mqd2hgllymrgu4aqd.onion/` |
-| [aoqin leaks](https://www.ransomlook.io/group/aoqin%20leaks) | 2026-12-25 | `http://aoqinwwrizxbrwm3qb6l4jzgujgmcetp4jaug7fqylbf3xcwqwzvbuid.onion/` |
-| [arachna leak](https://www.ransomlook.io/group/arachna%20leak) | 2026-12-24 | `http://ptyctpveqfevlukjw4hpdh6nb5oiemq6ek6tuuvxbtrfghvuutvscsid.onion/` |
-| [arcus media](https://www.ransomlook.io/group/arcus%20media) | 2026-12-25 | `http://arcuufpr5xxbbkin4mlidt7itmr6znlppk63jbtkeguuhszmc5g7qdyd.onion/` |
-| [aurora](https://www.ransomlook.io/group/aurora) | 2026-12-25 | `http://u6lieui2dakbctcjea2bz4r4q32r7t36nwljovqbv7mxs6o2smgxixid.onion/` |
-| [azur group](https://www.ransomlook.io/group/azur%20group) | 2026-12-25 | `http://azurir2zeebfxsc7qh6scodaywvjlwkxft4tsfefybhxwoglhp5poiqd.onion/` |
-| [barracuda](https://www.ransomlook.io/group/barracuda) | 2026-12-25 | `http://uvm6hk4wwstfddja5z5htgtlehmfyflffijz6iozsuqyacyibzxefkqd.onion/` |
-| [bavacai](https://www.ransomlook.io/group/bavacai) | 2026-12-25 | `http://t33zoj4qwv455fog7qnb2azi5xcdxkixughmmduzbw2rtdgryqfbh6id.onion/` |
+| [alduin](https://www.ransomlook.io/group/alduin) | 2026-12-26 | `http://lamz34cyea25fkfqhn5533gg4ghmf2jwardzhwb4qs453syjy46o3xyd.onion/` |
+| [ammit](https://www.ransomlook.io/group/ammit) | 2026-12-26 | `http://ammitrdsqwbiql5ac2gcvgfrliwnt5tvdlorymzhiumdhspdlkm2bgyd.onion/` |
+| [anubis](https://www.ransomlook.io/group/anubis) | 2026-12-26 | `http://anubisyfkh5rixydjpoo3jqucauajz2juybrbtuglcppjj2y3eg3y6ad.onion/`<br>`http://om6q4a6cyipxvt7ioudxt24cw4oqu4yodmqzl25mqd2hgllymrgu4aqd.onion/` |
+| [aoqin leaks](https://www.ransomlook.io/group/aoqin%20leaks) | 2026-12-26 | `http://aoqinwwrizxbrwm3qb6l4jzgujgmcetp4jaug7fqylbf3xcwqwzvbuid.onion/` |
+| [arachna leak](https://www.ransomlook.io/group/arachna%20leak) | 2026-12-26 | `http://ptyctpveqfevlukjw4hpdh6nb5oiemq6ek6tuuvxbtrfghvuutvscsid.onion/` |
+| [arcus media](https://www.ransomlook.io/group/arcus%20media) | 2026-12-26 | `http://arcuufpr5xxbbkin4mlidt7itmr6znlppk63jbtkeguuhszmc5g7qdyd.onion/` |
+| [aurora](https://www.ransomlook.io/group/aurora) | 2026-12-26 | `http://u6lieui2dakbctcjea2bz4r4q32r7t36nwljovqbv7mxs6o2smgxixid.onion/` |
+| [azur group](https://www.ransomlook.io/group/azur%20group) | 2026-12-26 | `http://azurir2zeebfxsc7qh6scodaywvjlwkxft4tsfefybhxwoglhp5poiqd.onion/` |
+| [barracuda](https://www.ransomlook.io/group/barracuda) | 2026-12-26 | `http://uvm6hk4wwstfddja5z5htgtlehmfyflffijz6iozsuqyacyibzxefkqd.onion/` |
+| [bavacai](https://www.ransomlook.io/group/bavacai) | 2026-12-26 | `http://t33zoj4qwv455fog7qnb2azi5xcdxkixughmmduzbw2rtdgryqfbh6id.onion/` |
 | [beast](https://www.ransomlook.io/group/beast) | 2026-12-24 | `http://beast6azu4f7fxjakiayhnssybibsgjnmy77a6duufqw5afjzfjhzuqd.onion/` |
-| [black nevas](https://www.ransomlook.io/group/black%20nevas) | 2026-12-25 | `http://ctyfftrjgtwdjzlgqh4avbd35sqrs6tde4oyam2ufbjch6oqpqtkdtid.onion/` |
-| [black x](https://www.ransomlook.io/group/black%20x) | 2026-12-25 | `http://blackxppq2jvqyg4slyg3sbszv7ib2avaaycvhff5qipgdoepqi57xyd.onion/` |
-| [blacklocks](https://www.ransomlook.io/group/blacklocks) | 2026-12-25 | `http://ybvjht7qcuhcml4pjcs7fgk57tzysplqtfq4i7yrwc6vjilin2dt2qad.onion/` |
-| [blackout](https://www.ransomlook.io/group/blackout) | 2026-12-25 | `http://black3gnkizshuynieigw6ejgpblb53mpasftzd6pydqpmq2vn2xf6yd.onion/` |
-| [bluewhale](https://www.ransomlook.io/group/bluewhale) | 2026-12-22 | `http://bluewh6bk2qt6wjib7qxdtplhgbwbi3p7cgofwnshfl5xo3xgwgstrid.onion/` |
-| [booba team](https://www.ransomlook.io/group/booba%20team) | 2026-12-25 | `http://7t3zi3e7ki6iseun77ofqtr6wmbpgnpc2ada6gstcxp54lw6q2zb7jad.onion/` |
-| [brain cipher](https://www.ransomlook.io/group/brain%20cipher) | 2026-12-25 | `http://vkvsgl7lhipjirmz6j5ubp3w3bwvxgcdbpi3fsbqngfynetqtw4w5hyd.onion/` |
-| [bravox](https://www.ransomlook.io/group/bravox) | 2026-12-25 | `http://bravoxxtrmqeeevhl7gdh2yzvlrjxajr66d33c7ozosrccx4cz7cepad.onion/`<br>`http://bravoxxwcfz5qk43ychgveprpd5mw5hvxfs4a2uz2okx7mumiht4fzyd.onion/` |
-| [cipherwolf](https://www.ransomlook.io/group/cipherwolf) | 2026-12-25 | `http://b63zgpxrwqttrr6ti3jvvezqdzahuirkkjuundu26gz4krtrrkncqjad.onion/` |
-| [climax](https://www.ransomlook.io/group/climax) | 2026-12-25 | `http://climaxf4srk4qzr5g7smfodx6q5ocpiwmls5qujfl7g3j33us4cksdad.onion/` |
-| [clop](https://www.ransomlook.io/group/clop) | 2026-12-25 | `http://clopofffr7tth6hsvxx3cys4qkshrbbiitnxfwts6hj64mtnaovjieyd.onion/`<br>`http://santat7kpllt6iyvqbr7q4amdv6dzrh6paatvyrzl7ry3zm72zigf4ad.onion/` |
-| [cmd organization](https://www.ransomlook.io/group/cmd%20organization) | 2026-12-25 | `http://cmdnkiqjije2tllr3biee2sjgj3i4robg2cbtilbnytdhh2wy3syrlyd.onion/` |
-| [contfr](https://www.ransomlook.io/group/contfr) | 2026-12-25 | `http://zprxx7sfc26rufggreanowmme5qqouqegr2efnko6erycquwvpq5egid.onion/` |
-| [cry0](https://www.ransomlook.io/group/cry0) | 2026-12-25 | `http://cryoblogedawivdcknyd4jsjxkrx3xrqqltxla6wwjjnzm3f3jaxjzqd.onion/` |
-| [crypto24](https://www.ransomlook.io/group/crypto24) | 2026-12-25 | `http://j5o5y2feotmhvr7cbcp2j2ewayv5mn5zenl3joqwx67gtfchhezjznad.onion/` |
-| [daixin](https://www.ransomlook.io/group/daixin) | 2026-12-25 | `http://7ukmkdtyxdkdivtjad57klqnd3kdsmq6tp45rrsxqnu76zzv3jvitlqd.onion/` |
-| [dark project](https://www.ransomlook.io/group/dark%20project) | 2026-12-25 | `http://darkprn3d3udnhpuxknsrhft3376lrz5tenhgkrxge5hxqe46pkbrwid.onion/` |
-| [datakeeper](https://www.ransomlook.io/group/datakeeper) | 2026-12-25 | `http://dc4nwiijwiffwztwzj5fngmcoppedrxg4jqj2tq67ontbini6qmlguid.onion/` |
-| [deadlock](https://www.ransomlook.io/group/deadlock) | 2026-12-25 | `http://deadblogdbdu5wprek7wa2o4ce7rnt6u6ntqeud3hzjjcveosgpsqqqd.onion/` |
-| [direwolf](https://www.ransomlook.io/group/direwolf) | 2026-12-25 | `http://direwolfcdkv5whaz2spehizdg22jsuf5aeje4asmetpbt6ri4jnd4qd.onion/` |
-| [doommageddon](https://www.ransomlook.io/group/doommageddon) | 2026-12-25 | `http://iacjvmxjb2ivqkxxzmde4w6g53gn6ym7c3g6mfifvejyhqtp4wrkypyd.onion/` |
-| [eclipse](https://www.ransomlook.io/group/eclipse) | 2026-12-25 | `http://eclipse4g5kxfwsvpu4qx5sdcnrji6gxl5gt67bucjlgt35g7akvjoid.onion/`<br>`http://yecdjimqiaekprxza6wkqecma4bwt757qiyfjngsaxg7rkjv4xukpwad.onion/` |
-| [emperador](https://www.ransomlook.io/group/emperador) | 2026-12-25 | `http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/` |
-| [endzone](https://www.ransomlook.io/group/endzone) | 2026-12-25 | `http://endzonezgz3sqzmtqg4acp4z7ao7xc6vunfhezjsnfqrm2ksudsredyd.onion/` |
-| [eraleign (apt73)](https://www.ransomlook.io/group/eraleign%20%28apt73%29) | 2026-12-25 | `http://bashe4aec32kr6zbifwd5x6xgjsmhg4tbowrbx4pneqhc5mqooyifpid.onion/`<br>`http://basheqtvzqwz4vp6ks5lm2ocq7i6tozqgf6vjcasj4ezmsy4bkpshhyd.onion/`<br>`http://basherq53eniermxovo3bkduw5qqq5bkqcml3qictfmamgvmzovykyqd.onion/`<br>`http://basherykagbxoaiaxkgqhmhd5gbmedwb3di4ig3ouovziagosv4n77qd.onion/`<br>`http://bashete63b3gcijfofpw6fmn3rwnmyi5aclp55n6awcfbexivexbhyad.onion/`<br>and 1 more in [leak-sites.csv](leak-sites.csv) |
-| [everest](https://www.ransomlook.io/group/everest) | 2026-12-25 | `http://everestndkvzcibcje2cqxhre2hmmybl3rn2gwzwsblz7gx6uryn5rad.onion/` |
-| [everstake](https://www.ransomlook.io/group/everstake) | 2026-12-25 | `http://everstakewfma6sxdpshoq4ebtnqamsxnajrtzu2cflai77kfup5kzyd.onion/` |
-| [exitium](https://www.ransomlook.io/group/exitium) | 2026-12-25 | `http://m3ksukzn2glzfdvlusohril7n3iyk4z4fudf6mm22lwhpbpt5aiee5qd.onion/` |
-| [falcon](https://www.ransomlook.io/group/falcon) | 2026-12-25 | `http://i7loab6thvz4lb7jdr3qoeumbvilwhbgnwsctnlfmvsv7g5s3vsiw6yd.onion/` |
-| [fulcrumsec](https://www.ransomlook.io/group/fulcrumsec) | 2026-12-25 | `http://4e3p3in2bl67hxchuwza7qvnpe7pyeloyztr5fnh257fxkovfhappjyd.onion/` |
-| [funksec](https://www.ransomlook.io/group/funksec) | 2026-12-25 | `http://funkiydk7c6j3vvck5zk2giml2u746fa5irwalw2kjem6tvofji7rwid.onion/`<br>`http://funknqn44slwmgwgnewne6bintbooauwkaupik4yrlgtycew3ergraid.onion/` |
-| [genesis](https://www.ransomlook.io/group/genesis) | 2026-12-25 | `http://genesis6ixpb5mcy4kudybtw5op2wqlrkocfogbnenz3c647ibqixiad.onion/` |
-| [global cybernetic collective](https://www.ransomlook.io/group/global%20cybernetic%20collective) | 2026-12-25 | `http://globalco44t2yl6ltgj74cwthr6b6olggl3srg7engqfhx72f6ni3cyd.onion/`<br>`http://globalrbweyhxxa5b65bjjsm5bfuqfs5ydizefupqcminoedzn6o2sqd.onion/` |
-| [global secret group](https://www.ransomlook.io/group/global%20secret%20group) | 2026-12-25 | `http://3u2h3ingiz45yyiplgbuflp6jex4xd2wtubvgjdg44nlgllrjv6qxxid.onion/`<br>`http://b5gozwifyvy5bhys3bsiq5tedhpot345udggjyb54fsjd2m7nteftkad.onion/`<br>`http://ee2iit5piqlarwz3kxm6ctkpbpt2olsxadq7lclqwnhlzaafamfbpiid.onion/`<br>`http://hnkclceyxgwa2g5fxvvu37bvpejqhpup5vlybxfx45h6xloyjnvxuuyd.onion/`<br>`http://o5lsqyar7ox25z734k6zaxt2vf7bsyi4q5rturi5iyxzqo3ica7bjsad.onion/` |
-| [gorgona](https://www.ransomlook.io/group/gorgona) | 2026-12-25 | `http://gorgona6rvmnbva6bpzkxhu2z3kwxzkw542mqpfncrrzrhgwbhyb7eqd.onion/` |
-| [gptlocker](https://www.ransomlook.io/group/gptlocker) | 2026-12-25 | `http://agznlsyqig44nihyodfjay3fnk33ktjduynv2kwcbsm5nbyarc42q4ad.onion/` |
-| [grep](https://www.ransomlook.io/group/grep) | 2026-12-25 | `http://grep3ql4yhlmpq5zy3en5bvenvfhrpzb6bgnkxeyse6basc7x4sqhgqd.onion/` |
-| [gunra](https://www.ransomlook.io/group/gunra) | 2026-12-25 | `http://lgiil72vkmdtbc3qv4tyq6wedyjxqr2qd4ze7xl2cxgerdnymxj7soqd.onion/` |
-| [h4x0r laab](https://www.ransomlook.io/group/h4x0r%20laab) | 2026-12-25 | `http://7vqintzesluik6z7wmn74gzhwdq4pihom5yfxpbm3sle72qjz424q2yd.onion/` |
-| [helix](https://www.ransomlook.io/group/helix) | 2026-12-25 | `http://helixr2sncrd3ndsz5oho6mzqw3x5u7mvox5zcsngc5wm7v4l5k7oryd.onion/` |
+| [black nevas](https://www.ransomlook.io/group/black%20nevas) | 2026-12-26 | `http://ctyfftrjgtwdjzlgqh4avbd35sqrs6tde4oyam2ufbjch6oqpqtkdtid.onion/` |
+| [black x](https://www.ransomlook.io/group/black%20x) | 2026-12-26 | `http://blackxppq2jvqyg4slyg3sbszv7ib2avaaycvhff5qipgdoepqi57xyd.onion/` |
+| [blacklocks](https://www.ransomlook.io/group/blacklocks) | 2026-12-26 | `http://ybvjht7qcuhcml4pjcs7fgk57tzysplqtfq4i7yrwc6vjilin2dt2qad.onion/` |
+| [blackout](https://www.ransomlook.io/group/blackout) | 2026-12-26 | `http://black3gnkizshuynieigw6ejgpblb53mpasftzd6pydqpmq2vn2xf6yd.onion/` |
+| [bluewhale](https://www.ransomlook.io/group/bluewhale) | 2026-12-26 | `http://bluewh6bk2qt6wjib7qxdtplhgbwbi3p7cgofwnshfl5xo3xgwgstrid.onion/` |
+| [booba team](https://www.ransomlook.io/group/booba%20team) | 2026-12-26 | `http://7t3zi3e7ki6iseun77ofqtr6wmbpgnpc2ada6gstcxp54lw6q2zb7jad.onion/` |
+| [brain cipher](https://www.ransomlook.io/group/brain%20cipher) | 2026-12-26 | `http://vkvsgl7lhipjirmz6j5ubp3w3bwvxgcdbpi3fsbqngfynetqtw4w5hyd.onion/` |
+| [bravox](https://www.ransomlook.io/group/bravox) | 2026-12-26 | `http://bravoxxtrmqeeevhl7gdh2yzvlrjxajr66d33c7ozosrccx4cz7cepad.onion/`<br>`http://bravoxxwcfz5qk43ychgveprpd5mw5hvxfs4a2uz2okx7mumiht4fzyd.onion/` |
+| [cipherwolf](https://www.ransomlook.io/group/cipherwolf) | 2026-12-26 | `http://b63zgpxrwqttrr6ti3jvvezqdzahuirkkjuundu26gz4krtrrkncqjad.onion/` |
+| [climax](https://www.ransomlook.io/group/climax) | 2026-12-26 | `http://climaxf4srk4qzr5g7smfodx6q5ocpiwmls5qujfl7g3j33us4cksdad.onion/` |
+| [clop](https://www.ransomlook.io/group/clop) | 2026-12-26 | `http://clopofffr7tth6hsvxx3cys4qkshrbbiitnxfwts6hj64mtnaovjieyd.onion/`<br>`http://santat7kpllt6iyvqbr7q4amdv6dzrh6paatvyrzl7ry3zm72zigf4ad.onion/` |
+| [cmd organization](https://www.ransomlook.io/group/cmd%20organization) | 2026-12-26 | `http://cmdnkiqjije2tllr3biee2sjgj3i4robg2cbtilbnytdhh2wy3syrlyd.onion/` |
+| [contfr](https://www.ransomlook.io/group/contfr) | 2026-12-26 | `http://zprxx7sfc26rufggreanowmme5qqouqegr2efnko6erycquwvpq5egid.onion/` |
+| [cry0](https://www.ransomlook.io/group/cry0) | 2026-12-26 | `http://cryoblogedawivdcknyd4jsjxkrx3xrqqltxla6wwjjnzm3f3jaxjzqd.onion/` |
+| [crypto24](https://www.ransomlook.io/group/crypto24) | 2026-12-26 | `http://j5o5y2feotmhvr7cbcp2j2ewayv5mn5zenl3joqwx67gtfchhezjznad.onion/` |
+| [daixin](https://www.ransomlook.io/group/daixin) | 2026-12-26 | `http://7ukmkdtyxdkdivtjad57klqnd3kdsmq6tp45rrsxqnu76zzv3jvitlqd.onion/` |
+| [dark project](https://www.ransomlook.io/group/dark%20project) | 2026-12-26 | `http://darkprn3d3udnhpuxknsrhft3376lrz5tenhgkrxge5hxqe46pkbrwid.onion/` |
+| [datakeeper](https://www.ransomlook.io/group/datakeeper) | 2026-12-26 | `http://dc4nwiijwiffwztwzj5fngmcoppedrxg4jqj2tq67ontbini6qmlguid.onion/` |
+| [deadlock](https://www.ransomlook.io/group/deadlock) | 2026-12-26 | `http://deadblogdbdu5wprek7wa2o4ce7rnt6u6ntqeud3hzjjcveosgpsqqqd.onion/` |
+| [direwolf](https://www.ransomlook.io/group/direwolf) | 2026-12-26 | `http://direwolfcdkv5whaz2spehizdg22jsuf5aeje4asmetpbt6ri4jnd4qd.onion/` |
+| [doommageddon](https://www.ransomlook.io/group/doommageddon) | 2026-12-26 | `http://iacjvmxjb2ivqkxxzmde4w6g53gn6ym7c3g6mfifvejyhqtp4wrkypyd.onion/` |
+| [eclipse](https://www.ransomlook.io/group/eclipse) | 2026-12-26 | `http://eclipse4g5kxfwsvpu4qx5sdcnrji6gxl5gt67bucjlgt35g7akvjoid.onion/`<br>`http://yecdjimqiaekprxza6wkqecma4bwt757qiyfjngsaxg7rkjv4xukpwad.onion/` |
+| [emperador](https://www.ransomlook.io/group/emperador) | 2026-12-26 | `http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/` |
+| [endzone](https://www.ransomlook.io/group/endzone) | 2026-12-26 | `http://endzonezgz3sqzmtqg4acp4z7ao7xc6vunfhezjsnfqrm2ksudsredyd.onion/` |
+| [eraleign (apt73)](https://www.ransomlook.io/group/eraleign%20%28apt73%29) | 2026-12-26 | `http://bashe4aec32kr6zbifwd5x6xgjsmhg4tbowrbx4pneqhc5mqooyifpid.onion/`<br>`http://basheqtvzqwz4vp6ks5lm2ocq7i6tozqgf6vjcasj4ezmsy4bkpshhyd.onion/`<br>`http://basherq53eniermxovo3bkduw5qqq5bkqcml3qictfmamgvmzovykyqd.onion/`<br>`http://basherykagbxoaiaxkgqhmhd5gbmedwb3di4ig3ouovziagosv4n77qd.onion/`<br>`http://bashete63b3gcijfofpw6fmn3rwnmyi5aclp55n6awcfbexivexbhyad.onion/`<br>and 1 more in [leak-sites.csv](leak-sites.csv) |
+| [everest](https://www.ransomlook.io/group/everest) | 2026-12-26 | `http://everestndkvzcibcje2cqxhre2hmmybl3rn2gwzwsblz7gx6uryn5rad.onion/` |
+| [everstake](https://www.ransomlook.io/group/everstake) | 2026-12-26 | `http://everstakewfma6sxdpshoq4ebtnqamsxnajrtzu2cflai77kfup5kzyd.onion/` |
+| [exitium](https://www.ransomlook.io/group/exitium) | 2026-12-26 | `http://m3ksukzn2glzfdvlusohril7n3iyk4z4fudf6mm22lwhpbpt5aiee5qd.onion/` |
+| [exodus](https://www.ransomlook.io/group/exodus) | 2026-12-26 | `http://ddaztq2ky4enz7bh33zmza33iqov74ms6wsk3sayxwzbpr3c3cf4naqd.onion:5000/` |
+| [falcon](https://www.ransomlook.io/group/falcon) | 2026-12-26 | `http://i7loab6thvz4lb7jdr3qoeumbvilwhbgnwsctnlfmvsv7g5s3vsiw6yd.onion/` |
+| [fulcrumsec](https://www.ransomlook.io/group/fulcrumsec) | 2026-12-26 | `http://4e3p3in2bl67hxchuwza7qvnpe7pyeloyztr5fnh257fxkovfhappjyd.onion/` |
+| [funksec](https://www.ransomlook.io/group/funksec) | 2026-12-26 | `http://funkiydk7c6j3vvck5zk2giml2u746fa5irwalw2kjem6tvofji7rwid.onion/`<br>`http://funknqn44slwmgwgnewne6bintbooauwkaupik4yrlgtycew3ergraid.onion/` |
+| [genesis](https://www.ransomlook.io/group/genesis) | 2026-12-26 | `http://genesis6ixpb5mcy4kudybtw5op2wqlrkocfogbnenz3c647ibqixiad.onion/` |
+| [global cybernetic collective](https://www.ransomlook.io/group/global%20cybernetic%20collective) | 2026-12-26 | `http://globalco44t2yl6ltgj74cwthr6b6olggl3srg7engqfhx72f6ni3cyd.onion/`<br>`http://globalrbweyhxxa5b65bjjsm5bfuqfs5ydizefupqcminoedzn6o2sqd.onion/` |
+| [global secret group](https://www.ransomlook.io/group/global%20secret%20group) | 2026-12-26 | `http://3u2h3ingiz45yyiplgbuflp6jex4xd2wtubvgjdg44nlgllrjv6qxxid.onion/`<br>`http://b5gozwifyvy5bhys3bsiq5tedhpot345udggjyb54fsjd2m7nteftkad.onion/`<br>`http://ee2iit5piqlarwz3kxm6ctkpbpt2olsxadq7lclqwnhlzaafamfbpiid.onion/`<br>`http://hnkclceyxgwa2g5fxvvu37bvpejqhpup5vlybxfx45h6xloyjnvxuuyd.onion/`<br>`http://o5lsqyar7ox25z734k6zaxt2vf7bsyi4q5rturi5iyxzqo3ica7bjsad.onion/` |
+| [gorgona](https://www.ransomlook.io/group/gorgona) | 2026-12-26 | `http://gorgona6rvmnbva6bpzkxhu2z3kwxzkw542mqpfncrrzrhgwbhyb7eqd.onion/` |
+| [gptlocker](https://www.ransomlook.io/group/gptlocker) | 2026-12-26 | `http://agznlsyqig44nihyodfjay3fnk33ktjduynv2kwcbsm5nbyarc42q4ad.onion/` |
+| [grep](https://www.ransomlook.io/group/grep) | 2026-12-26 | `http://grep3ql4yhlmpq5zy3en5bvenvfhrpzb6bgnkxeyse6basc7x4sqhgqd.onion/` |
+| [gunra](https://www.ransomlook.io/group/gunra) | 2026-12-26 | `http://lgiil72vkmdtbc3qv4tyq6wedyjxqr2qd4ze7xl2cxgerdnymxj7soqd.onion/` |
+| [h4x0r laab](https://www.ransomlook.io/group/h4x0r%20laab) | 2026-12-26 | `http://7vqintzesluik6z7wmn74gzhwdq4pihom5yfxpbm3sle72qjz424q2yd.onion/` |
+| [helix](https://www.ransomlook.io/group/helix) | 2026-12-26 | `http://helixr2sncrd3ndsz5oho6mzqw3x5u7mvox5zcsngc5wm7v4l5k7oryd.onion/` |
 | [hyflock](https://www.ransomlook.io/group/hyflock) | 2026-12-25 | `http://yhgphvfgaecacgtlbn67u7yfhafe6evnj4gs4s2oyb3hzjnlhq45azqd.onion/` |
-| [iah647](https://www.ransomlook.io/group/iah647) | 2026-12-25 | `http://iah6477wcvisc45wl54u524fbrh4dnmtcctpg2fpe5epf3jbpkiwu4qd.onion/` |
-| [inc ransom](https://www.ransomlook.io/group/inc%20ransom) | 2026-12-25 | `http://incbacg6bfwtrlzwdbqc55gsfl763s3twdtwhp27dzuik6s6rwdcityd.onion/`<br>`http://incblog4uttkxd6b4grii6k2qcj2tn5k37seep5xto3dlghyqla7u7qd.onion/` |
-| [inception](https://www.ransomlook.io/group/inception) | 2026-12-25 | `http://incptbug3ziqym4rhgsj7h7hbpzt3v4ympcf42gsdb5haqq237fziaad.onion/` |
-| [insomnia](https://www.ransomlook.io/group/insomnia) | 2026-12-25 | `http://i62huw7ve22rpyw6lnq3kmfump2dmsg4xpveec3ere73njwatrz74gad.onion/` |
-| [ivy glimmer](https://www.ransomlook.io/group/ivy%20glimmer) | 2026-12-25 | `http://pondkdvgg3hphaoebns45c3w3rwwet3we2efetn3sijeshuvnr3rkrqd.onion/` |
-| [kairos](https://www.ransomlook.io/group/kairos) | 2026-12-25 | `http://cvfgzmrcam5efoqx4lkdejv5nb6icocsla2tn2dzw4b7wlyf4luz7fyd.onion/` |
-| [kazu](https://www.ransomlook.io/group/kazu) | 2026-12-25 | `http://6czlbd2jfiy6765fbnbnzuwuqocg57ebvp3tbm35kib425k4qnmiiiqd.onion/` |
-| [kestra](https://www.ransomlook.io/group/kestra) | 2026-12-25 | `http://kestraaaa7bgmb5cqqq3tyf2oywjagwz7ibcixfefsmsmbdzuy7nfuyd.onion/` |
-| [kn0tt](https://www.ransomlook.io/group/kn0tt) | 2026-12-25 | `http://knottqkzn5zrqwpwhw6ebolftmwupbzidtjjpx3femppas4hscx76cad.onion/` |
-| [kotik](https://www.ransomlook.io/group/kotik) | 2026-12-25 | `http://kotikkkgwkvwbvsy7ipjn5jvpo4ir7cvqc5w4aiemmjl5hugx5rb5fid.onion/` |
-| [krybit](https://www.ransomlook.io/group/krybit) | 2026-12-25 | `http://krybieodq754vlwufrsuxaswxb5zpxyibaawmed2jaduoz2e5m56hmid.onion/`<br>`http://krybitqsdzwmhnitvwuhvsntfgf2wrhxveyxroxpc44c6gkft2cqldyd.onion/`<br>`http://krybitx3fh5krdnhegyp2ob3lhizsaiadturtio3ginf7it5gsdgu2yd.onion/`<br>`http://krybitxdpxohsmjooeb3gbgpmdddreh6mnflzac6bnezz74b7yje67yd.onion/` |
-| [lamashtu](https://www.ransomlook.io/group/lamashtu) | 2026-12-25 | `http://lamashtux5j74mcm7lwwgn5yrvuwtrpxjoyendif3v3hrztjesfoyayd.onion/` |
-| [leaknet](https://www.ransomlook.io/group/leaknet) | 2026-12-25 | `http://nleakk6sejx45jxtk7x6iyt65hwvfrkifc5v7ertdlwm3gttbpvlvxqd.onion/` |
+| [iah647](https://www.ransomlook.io/group/iah647) | 2026-12-26 | `http://iah6477wcvisc45wl54u524fbrh4dnmtcctpg2fpe5epf3jbpkiwu4qd.onion/` |
+| [inc ransom](https://www.ransomlook.io/group/inc%20ransom) | 2026-12-26 | `http://incbacg6bfwtrlzwdbqc55gsfl763s3twdtwhp27dzuik6s6rwdcityd.onion/`<br>`http://incblog4uttkxd6b4grii6k2qcj2tn5k37seep5xto3dlghyqla7u7qd.onion/` |
+| [inception](https://www.ransomlook.io/group/inception) | 2026-12-26 | `http://incptbug3ziqym4rhgsj7h7hbpzt3v4ympcf42gsdb5haqq237fziaad.onion/` |
+| [insomnia](https://www.ransomlook.io/group/insomnia) | 2026-12-26 | `http://i62huw7ve22rpyw6lnq3kmfump2dmsg4xpveec3ere73njwatrz74gad.onion/` |
+| [ivy glimmer](https://www.ransomlook.io/group/ivy%20glimmer) | 2026-12-26 | `http://pondkdvgg3hphaoebns45c3w3rwwet3we2efetn3sijeshuvnr3rkrqd.onion/` |
+| [kairos](https://www.ransomlook.io/group/kairos) | 2026-12-26 | `http://cvfgzmrcam5efoqx4lkdejv5nb6icocsla2tn2dzw4b7wlyf4luz7fyd.onion/` |
+| [kazu](https://www.ransomlook.io/group/kazu) | 2026-12-26 | `http://6czlbd2jfiy6765fbnbnzuwuqocg57ebvp3tbm35kib425k4qnmiiiqd.onion/` |
+| [kestra](https://www.ransomlook.io/group/kestra) | 2026-12-26 | `http://kestraaaa7bgmb5cqqq3tyf2oywjagwz7ibcixfefsmsmbdzuy7nfuyd.onion/` |
+| [kn0tt](https://www.ransomlook.io/group/kn0tt) | 2026-12-26 | `http://knottqkzn5zrqwpwhw6ebolftmwupbzidtjjpx3femppas4hscx76cad.onion/` |
+| [kotik](https://www.ransomlook.io/group/kotik) | 2026-12-26 | `http://kotikkkgwkvwbvsy7ipjn5jvpo4ir7cvqc5w4aiemmjl5hugx5rb5fid.onion/` |
+| [krybit](https://www.ransomlook.io/group/krybit) | 2026-12-26 | `http://krybieodq754vlwufrsuxaswxb5zpxyibaawmed2jaduoz2e5m56hmid.onion/`<br>`http://krybitqsdzwmhnitvwuhvsntfgf2wrhxveyxroxpc44c6gkft2cqldyd.onion/`<br>`http://krybitx3fh5krdnhegyp2ob3lhizsaiadturtio3ginf7it5gsdgu2yd.onion/`<br>`http://krybitxdpxohsmjooeb3gbgpmdddreh6mnflzac6bnezz74b7yje67yd.onion/` |
+| [lamashtu](https://www.ransomlook.io/group/lamashtu) | 2026-12-26 | `http://lamashtux5j74mcm7lwwgn5yrvuwtrpxjoyendif3v3hrztjesfoyayd.onion/` |
+| [leaknet](https://www.ransomlook.io/group/leaknet) | 2026-12-26 | `http://nleakk6sejx45jxtk7x6iyt65hwvfrkifc5v7ertdlwm3gttbpvlvxqd.onion/` |
 | [lockbit3](https://www.ransomlook.io/group/lockbit3) | 2026-12-25 | `http://lockbit3753ekiocyo5epmpy6klmejchjtzddoekjlnt6mu3qh4de2id.onion/` |
-| [lockbit5](https://www.ransomlook.io/group/lockbit5) | 2026-12-25 | `http://lockbitapt67g6rwzjbcxnww5efpg4qok6vpfeth7wx3okj52ks4wtad.onion/` |
-| [m3rx](https://www.ransomlook.io/group/m3rx) | 2026-12-25 | `http://4k6plf4h2cm2nco6ae3inrsxnmqgl6lllmwefydhnlcq4tuhwbj4qpad.onion/` |
-| [memory hole](https://www.ransomlook.io/group/memory%20hole) | 2026-12-25 | `http://okoxtu56sdu3fe67psul637lesspv723sdmfei26xwg57m6i44qjfwad.onion/` |
-| [metaencryptor](https://www.ransomlook.io/group/metaencryptor) | 2026-12-25 | `http://metacrptmytukkj7ajwjovdpjqzd7esg5v3sg344uzhigagpezcqlpyd.onion/`<br>`https://metacrpttdfpbm4qoxzcrqqgr6e6zafpazgxm72knmujw2mwvi34rwad.onion/` |
-| [money message](https://www.ransomlook.io/group/money%20message) | 2026-12-25 | `http://blogvl7tjyjvsfthobttze52w36wwiz34hrfcmorgvdzb6hikucb7aqd.onion/` |
-| [morpheus](https://www.ransomlook.io/group/morpheus) | 2026-12-25 | `http://izsp6ipui4ctgxfugbgtu65kzefrucltyfpbxplmfybl5swiadpljmyd.onion/` |
-| [ms13-089](https://www.ransomlook.io/group/ms13-089) | 2026-12-25 | `http://msleakjir7pxbe6onlqe5uwgvdmy6nq4mnwfy7ojswbhnleenm77vgad.onion/` |
-| [mydata](https://www.ransomlook.io/group/mydata) | 2026-12-25 | `http://mydatae2d63il5oaxxangwnid5loq2qmtsol2ozr6vtb7yfm5ypzo6id.onion/blog` |
-| [n0n](https://www.ransomlook.io/group/n0n) | 2026-12-25 | `http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/` |
-| [netrunner](https://www.ransomlook.io/group/netrunner) | 2026-12-25 | `http://netrunrsb3bivj5gnwajzxlig5qkteb6edgthxj7fmsvhkzxtwfxwaad.onion/` |
-| [nightspire](https://www.ransomlook.io/group/nightspire) | 2026-12-25 | `http://nspirep7orjq73k2x2fwh2mxgh74vm2now6cdbnnxjk2f5wn34bmdxad.onion/` |
-| [nitrogen](https://www.ransomlook.io/group/nitrogen) | 2026-12-25 | `http://nitrogenczslprh3xyw6lh5xyjvmsz7ciljoqxxknd7uymkfetfhgvqd.onion/` |
-| [noname057](https://www.ransomlook.io/group/noname057) | 2026-12-25 | `http://nnmo57xxqhah6i2tydttlvjg7azar6ifek3odif2j5672mvhfq7ojnid.onion/` |
-| [obsoft](https://www.ransomlook.io/group/obsoft) | 2026-12-25 | `http://6hzpdc5pxt57jmjxyegwjyhcinr2z3ajucizndehykz7zfrtaptln5qd.onion/` |
-| [onslaught](https://www.ransomlook.io/group/onslaught) | 2026-12-25 | `http://onpwnepzp6klxlbywsmynyfxsbfnm4jfksrcztni4dbngkzbf2nb3mqd.onion/` |
-| [orova](https://www.ransomlook.io/group/orova) | 2026-12-25 | `http://mll5ddmdzgiq2siv3qnocmmqyiigfpajtc663xtf32qtp6weycyx2hyd.onion/` |
-| [osiris2026](https://www.ransomlook.io/group/osiris2026) | 2026-12-25 | `http://osiris3cis6yty3tv3itsqw5ks6ovhqursfezkogmtian47synembtad.onion/` |
-| [osyolorz collective](https://www.ransomlook.io/group/osyolorz%20collective) | 2026-12-25 | `http://hackerosyolorz77y7vwj57zobwdeuzydhctz3kuuzr52ylzayvxuqyd.onion/` |
-| [panzer](https://www.ransomlook.io/group/panzer) | 2026-12-25 | `http://pnzruro7syvwvefx5mpo2fhzi4jftgquynsqf3vy5x3no57yp2iz4nyd.onion/` |
-| [paradox](https://www.ransomlook.io/group/paradox) | 2026-12-25 | `http://paradxwr67n5awovr3y2lzbpxuyvucl42l3qpg2qpl6wf2agfulor7ad.onion/` |
-| [payload](https://www.ransomlook.io/group/payload) | 2026-12-25 | `http://payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd.onion/` |
-| [payoutsking](https://www.ransomlook.io/group/payoutsking) | 2026-12-25 | `http://payoutsgn7cy6uliwevdqspncjpfxpmzgirwl2au65la7rfs5x3qnbqd.onion/` |
-| [pear](https://www.ransomlook.io/group/pear) | 2026-12-25 | `http://peargxn3oki34c4savcbcfqofjjwjnnyrlrbszfv6ujlx36mhrh57did.onion/`<br>`http://pearsmob5sn44ismokiusuld34pnfwi6ctgin3qbvonpoob4lh3rmtqd.onion/` |
-| [pixelleaks](https://www.ransomlook.io/group/pixelleaks) | 2026-12-25 | `http://pixelra2qbx7zhvb6mxdzxlo6rxm2mtouhbabqmdzyd4fesicvbz7bqd.onion/` |
-| [play](https://www.ransomlook.io/group/play) | 2026-12-25 | `http://ipi4tiumgzjsym6pyuzrfqrtwskokxokqannmd6sa24shvr7x5kxdvqd.onion/`<br>`http://j75o7xvvsm4lpsjhkjvb4wl2q6ajegvabe6oswthuaubbykk4xkzgpid.onion/` |
-| [qilin](https://www.ransomlook.io/group/qilin) | 2026-12-25 | `http://ijzn3sicrcy7guixkzjkib4ukbiilwc3xhnmby4mcbccnsd7j2rekvqd.onion/` |
-| [qilin-securotrop](https://www.ransomlook.io/group/qilin-securotrop) | 2026-12-25 | `http://securo45z554mw7rgrt7wcgv5eenj2xmxyrsdj3fcjsvindu63s4bsid.onion/` |
-| [ransomexx](https://www.ransomlook.io/group/ransomexx) | 2026-12-25 | `http://rnsm777cdsjrsdlbs4v5qoeppu3px6sb2igmh53jzrx7ipcrbjz5b2ad.onion/` |
-| [ransomhouse](https://www.ransomlook.io/group/ransomhouse) | 2026-12-25 | `http://zohlm7ahjwegcedoz7lrdrti7bvpofymcayotp744qhx6gjmxbuo2yid.onion/` |
-| [redact](https://www.ransomlook.io/group/redact) | 2026-12-25 | `http://neclc36yt4yaa5lv54kh4qbhvjcvuv6nnaurqowkellytpvj3afh4aid.onion/` |
-| [redwire](https://www.ransomlook.io/group/redwire) | 2026-12-25 | `http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/` |
-| [rhysida](https://www.ransomlook.io/group/rhysida) | 2026-12-25 | `http://rhysidafc6lm7qa2mkiukbezh7zuth3i4wof4mh2audkymscjm6yegad.onion/`<br>`http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/` |
-| [rooklocker](https://www.ransomlook.io/group/rooklocker) | 2026-12-25 | `http://nm6wesaejdysih6oyr3qarle6wy36kcm4is6xnpvsfokrsh3qjvyloyd.onion/` |
-| [run some wares](https://www.ransomlook.io/group/run%20some%20wares) | 2026-12-25 | `http://rnsmwareartse3m4hjsumjf222pnka6gad26cqxqmbjvevhbnym5p6ad.onion/` |
-| [safepay](https://www.ransomlook.io/group/safepay) | 2026-12-25 | `http://safepaypfxntwixwjrlcscft433ggemlhgkkdupi2ynhtcmvdgubmoyd.onion/` |
-| [sanguis](https://www.ransomlook.io/group/sanguis) | 2026-12-25 | `http://3l6udyjwn7oixuozl4j4m73r7dv4tnlonnwwwztnnfotzfpknyzbioqd.onion/` |
-| [scarlettgroup](https://www.ransomlook.io/group/scarlettgroup) | 2026-12-25 | `http://scarlettgutttdlyxz6rdqfslpdvdqnnzuxvzfsqavys2hvtnd3aidyd.onion/` |
-| [scattered lapsus$ hunters](https://www.ransomlook.io/group/scattered%20lapsus%24%20hunters) | 2026-12-25 | `http://shinypogk4jjniry5qi7247tznop6mxdrdte2k6pdu5cyo43vdzmrwid.onion/` |
-| [secp0](https://www.ransomlook.io/group/secp0) | 2026-12-25 | `http://secponewsxgrlnirowclps2kllzaotaf5w2bsvktdnz4qhjr2jnwvvyd.onion/` |
-| [securotrop](https://www.ransomlook.io/group/securotrop) | 2026-12-18 | `http://securo45z554mw7rgrt7wcgv5eenj2xmxyrsdj3fcjsvindu63s4bsid.onion/` |
-| [settra](https://www.ransomlook.io/group/settra) | 2026-12-25 | `http://settra5ldqwgtw5q7z5awbsvlksakyfojuc5slgrz5lvapune4fantqd.onion/` |
-| [shadowbyt3$](https://www.ransomlook.io/group/shadowbyt3%24) | 2026-12-25 | `http://sdwbyttda4uzwdffbt4m7niuodiwhcgmkyxqg5nly2bjxqa6xtbe3fyd.onion/` |
-| [shard](https://www.ransomlook.io/group/shard) | 2026-12-25 | `http://au7cl4uhmcu4m4ewlesyjvvobaenjaiutnccs4rv2qbooz5hvi7g4lad.onion/` |
-| [shiba](https://www.ransomlook.io/group/shiba) | 2026-12-25 | `http://shibaitobajtr6yctvrijfitnugfulkmprrqbmu2ysk3zyzx2ufe3yqd.onion/` |
-| [shinyhunters](https://www.ransomlook.io/group/shinyhunters) | 2026-12-25 | `http://shinyazvxkdfoqmpht7xyqo2xa2vlqzzalkqqmkfq3nsfbinmkukhjad.onion/`<br>`http://shinypogk4jjniry5qi7247tznop6mxdrdte2k6pdu5cyo43vdzmrwid.onion/` |
-| [silentvault](https://www.ransomlook.io/group/silentvault) | 2026-12-25 | `http://lnvpdjkv2bflmmotu3doqxhzks2m2svuiirdiizjfe7p3e5isfg4xqid.onion/` |
-| [space bears](https://www.ransomlook.io/group/space%20bears) | 2026-12-25 | `http://5butbkrljkaorg5maepuca25oma7eiwo6a2rlhvkblb4v6mf3ki2ovid.onion/` |
-| [spirals](https://www.ransomlook.io/group/spirals) | 2026-12-25 | `http://spiralstfe7rtbna7zlv6szdwmjvjszf2d64zkf6z5jykrwnw5jbgpyd.onion/` |
-| [storm](https://www.ransomlook.io/group/storm) | 2026-12-25 | `http://yqhecvqtdvq6p7duqcgw2qca77spbgakxcoibtx6zpvfshltsbbbhfqd.onion/` |
-| [sub-rosa](https://www.ransomlook.io/group/sub-rosa) | 2026-12-25 | `http://rosamujzs7nmgesuhdijcky3rksc5f7y5mlq6p7nv6cinse432vex3yd.onion/` |
-| [syntax](https://www.ransomlook.io/group/syntax) | 2026-12-25 | `http://syntaxun5qjrkctaalxhrlibiczo7nke5latuukggyqte2oy5iwpn7qd.onion/` |
-| [takahashi](https://www.ransomlook.io/group/takahashi) | 2026-12-25 | `http://h6eosgn6e2lcqwczsp4ktgww3uhmaqyylk75exsnhityjn6pcbd57sqd.onion/` |
-| [takeover](https://www.ransomlook.io/group/takeover) | 2026-12-25 | `http://takeovermbi5fpbyxgdda2pj2arpk4al6pw3syrmqs52c2pwtydt37ad.onion/` |
-| [team underground](https://www.ransomlook.io/group/team%20underground) | 2026-12-25 | `http://47glxkuxyayqrvugfumgsblrdagvrah7gttfscgzn56eyss5wg3uvmqd.onion/` |
-| [tempest](https://www.ransomlook.io/group/tempest) | 2026-12-25 | `http://kqbxsapxab55zxvxg5rlsb463tiudfxion722xl2jd4sxgi5lbueplqd.onion/` |
-| [termite](https://www.ransomlook.io/group/termite) | 2026-12-25 | `http://termiteuslbumdge2zmfmfcsrvmvsfe4gvyudc5j6cdnisnhtftvokid.onion/` |
-| [threatmarket](https://www.ransomlook.io/group/threatmarket) | 2026-12-25 | `http://hi6bo2aihmuzkaj6gi6sigmut5bcwvguqpma3hwxsjfbqsccnchmybid.onion/` |
-| [titan](https://www.ransomlook.io/group/titan) | 2026-12-25 | `http://x4bccxlsmjsxlnnf3ocvndlshgfkagzytpqmsjnlfykceumnw6i4hkqd.onion/leaked` |
+| [lockbit5](https://www.ransomlook.io/group/lockbit5) | 2026-12-26 | `http://lockbitapt67g6rwzjbcxnww5efpg4qok6vpfeth7wx3okj52ks4wtad.onion/` |
+| [m3rx](https://www.ransomlook.io/group/m3rx) | 2026-12-26 | `http://4k6plf4h2cm2nco6ae3inrsxnmqgl6lllmwefydhnlcq4tuhwbj4qpad.onion/` |
+| [memory hole](https://www.ransomlook.io/group/memory%20hole) | 2026-12-26 | `http://okoxtu56sdu3fe67psul637lesspv723sdmfei26xwg57m6i44qjfwad.onion/` |
+| [metaencryptor](https://www.ransomlook.io/group/metaencryptor) | 2026-12-26 | `http://metacrptmytukkj7ajwjovdpjqzd7esg5v3sg344uzhigagpezcqlpyd.onion/`<br>`https://metacrpttdfpbm4qoxzcrqqgr6e6zafpazgxm72knmujw2mwvi34rwad.onion/` |
+| [money message](https://www.ransomlook.io/group/money%20message) | 2026-12-26 | `http://blogvl7tjyjvsfthobttze52w36wwiz34hrfcmorgvdzb6hikucb7aqd.onion/` |
+| [morpheus](https://www.ransomlook.io/group/morpheus) | 2026-12-26 | `http://izsp6ipui4ctgxfugbgtu65kzefrucltyfpbxplmfybl5swiadpljmyd.onion/` |
+| [ms13-089](https://www.ransomlook.io/group/ms13-089) | 2026-12-26 | `http://msleakjir7pxbe6onlqe5uwgvdmy6nq4mnwfy7ojswbhnleenm77vgad.onion/` |
+| [mydata](https://www.ransomlook.io/group/mydata) | 2026-12-26 | `http://mydatae2d63il5oaxxangwnid5loq2qmtsol2ozr6vtb7yfm5ypzo6id.onion/blog` |
+| [n0n](https://www.ransomlook.io/group/n0n) | 2026-12-26 | `http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/` |
+| [netrunner](https://www.ransomlook.io/group/netrunner) | 2026-12-26 | `http://netrunrsb3bivj5gnwajzxlig5qkteb6edgthxj7fmsvhkzxtwfxwaad.onion/` |
+| [nightspire](https://www.ransomlook.io/group/nightspire) | 2026-12-26 | `http://nspirep7orjq73k2x2fwh2mxgh74vm2now6cdbnnxjk2f5wn34bmdxad.onion/` |
+| [nitrogen](https://www.ransomlook.io/group/nitrogen) | 2026-12-26 | `http://nitrogenczslprh3xyw6lh5xyjvmsz7ciljoqxxknd7uymkfetfhgvqd.onion/` |
+| [noname057](https://www.ransomlook.io/group/noname057) | 2026-12-26 | `http://nnmo57xxqhah6i2tydttlvjg7azar6ifek3odif2j5672mvhfq7ojnid.onion/` |
+| [obsoft](https://www.ransomlook.io/group/obsoft) | 2026-12-26 | `http://6hzpdc5pxt57jmjxyegwjyhcinr2z3ajucizndehykz7zfrtaptln5qd.onion/` |
+| [onslaught](https://www.ransomlook.io/group/onslaught) | 2026-12-26 | `http://onpwnepzp6klxlbywsmynyfxsbfnm4jfksrcztni4dbngkzbf2nb3mqd.onion/` |
+| [orova](https://www.ransomlook.io/group/orova) | 2026-12-26 | `http://mll5ddmdzgiq2siv3qnocmmqyiigfpajtc663xtf32qtp6weycyx2hyd.onion/` |
+| [osiris2026](https://www.ransomlook.io/group/osiris2026) | 2026-12-26 | `http://osiris3cis6yty3tv3itsqw5ks6ovhqursfezkogmtian47synembtad.onion/` |
+| [osyolorz collective](https://www.ransomlook.io/group/osyolorz%20collective) | 2026-12-26 | `http://hackerosyolorz77y7vwj57zobwdeuzydhctz3kuuzr52ylzayvxuqyd.onion/` |
+| [panzer](https://www.ransomlook.io/group/panzer) | 2026-12-26 | `http://pnzruro7syvwvefx5mpo2fhzi4jftgquynsqf3vy5x3no57yp2iz4nyd.onion/` |
+| [paradox](https://www.ransomlook.io/group/paradox) | 2026-12-26 | `http://paradxwr67n5awovr3y2lzbpxuyvucl42l3qpg2qpl6wf2agfulor7ad.onion/` |
+| [payload](https://www.ransomlook.io/group/payload) | 2026-12-26 | `http://payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd.onion/` |
+| [payoutsking](https://www.ransomlook.io/group/payoutsking) | 2026-12-26 | `http://payoutsgn7cy6uliwevdqspncjpfxpmzgirwl2au65la7rfs5x3qnbqd.onion/` |
+| [pear](https://www.ransomlook.io/group/pear) | 2026-12-26 | `http://peargxn3oki34c4savcbcfqofjjwjnnyrlrbszfv6ujlx36mhrh57did.onion/`<br>`http://pearsmob5sn44ismokiusuld34pnfwi6ctgin3qbvonpoob4lh3rmtqd.onion/` |
+| [pixelleaks](https://www.ransomlook.io/group/pixelleaks) | 2026-12-26 | `http://pixelra2qbx7zhvb6mxdzxlo6rxm2mtouhbabqmdzyd4fesicvbz7bqd.onion/` |
+| [play](https://www.ransomlook.io/group/play) | 2026-12-26 | `http://ipi4tiumgzjsym6pyuzrfqrtwskokxokqannmd6sa24shvr7x5kxdvqd.onion/`<br>`http://j75o7xvvsm4lpsjhkjvb4wl2q6ajegvabe6oswthuaubbykk4xkzgpid.onion/` |
+| [qilin](https://www.ransomlook.io/group/qilin) | 2026-12-26 | `http://ijzn3sicrcy7guixkzjkib4ukbiilwc3xhnmby4mcbccnsd7j2rekvqd.onion/` |
+| [qilin-securotrop](https://www.ransomlook.io/group/qilin-securotrop) | 2026-12-26 | `http://securo45z554mw7rgrt7wcgv5eenj2xmxyrsdj3fcjsvindu63s4bsid.onion/` |
+| [ransomexx](https://www.ransomlook.io/group/ransomexx) | 2026-12-26 | `http://rnsm777cdsjrsdlbs4v5qoeppu3px6sb2igmh53jzrx7ipcrbjz5b2ad.onion/` |
+| [ransomhouse](https://www.ransomlook.io/group/ransomhouse) | 2026-12-26 | `http://zohlm7ahjwegcedoz7lrdrti7bvpofymcayotp744qhx6gjmxbuo2yid.onion/` |
+| [redact](https://www.ransomlook.io/group/redact) | 2026-12-26 | `http://neclc36yt4yaa5lv54kh4qbhvjcvuv6nnaurqowkellytpvj3afh4aid.onion/` |
+| [redwire](https://www.ransomlook.io/group/redwire) | 2026-12-26 | `http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/` |
+| [rhysida](https://www.ransomlook.io/group/rhysida) | 2026-12-26 | `http://rhysidafc6lm7qa2mkiukbezh7zuth3i4wof4mh2audkymscjm6yegad.onion/`<br>`http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/` |
+| [rooklocker](https://www.ransomlook.io/group/rooklocker) | 2026-12-26 | `http://nm6wesaejdysih6oyr3qarle6wy36kcm4is6xnpvsfokrsh3qjvyloyd.onion/` |
+| [run some wares](https://www.ransomlook.io/group/run%20some%20wares) | 2026-12-26 | `http://rnsmwareartse3m4hjsumjf222pnka6gad26cqxqmbjvevhbnym5p6ad.onion/` |
+| [safepay](https://www.ransomlook.io/group/safepay) | 2026-12-26 | `http://safepaypfxntwixwjrlcscft433ggemlhgkkdupi2ynhtcmvdgubmoyd.onion/` |
+| [sanguis](https://www.ransomlook.io/group/sanguis) | 2026-12-26 | `http://3l6udyjwn7oixuozl4j4m73r7dv4tnlonnwwwztnnfotzfpknyzbioqd.onion/` |
+| [scarlettgroup](https://www.ransomlook.io/group/scarlettgroup) | 2026-12-26 | `http://scarlettgutttdlyxz6rdqfslpdvdqnnzuxvzfsqavys2hvtnd3aidyd.onion/` |
+| [scattered lapsus$ hunters](https://www.ransomlook.io/group/scattered%20lapsus%24%20hunters) | 2026-12-26 | `http://shinypogk4jjniry5qi7247tznop6mxdrdte2k6pdu5cyo43vdzmrwid.onion/` |
+| [secp0](https://www.ransomlook.io/group/secp0) | 2026-12-26 | `http://secponewsxgrlnirowclps2kllzaotaf5w2bsvktdnz4qhjr2jnwvvyd.onion/` |
+| [securotrop](https://www.ransomlook.io/group/securotrop) | 2026-12-26 | `http://securo45z554mw7rgrt7wcgv5eenj2xmxyrsdj3fcjsvindu63s4bsid.onion/` |
+| [settra](https://www.ransomlook.io/group/settra) | 2026-12-26 | `http://settra5ldqwgtw5q7z5awbsvlksakyfojuc5slgrz5lvapune4fantqd.onion/` |
+| [shadowbyt3$](https://www.ransomlook.io/group/shadowbyt3%24) | 2026-12-26 | `http://sdwbyttda4uzwdffbt4m7niuodiwhcgmkyxqg5nly2bjxqa6xtbe3fyd.onion/` |
+| [shard](https://www.ransomlook.io/group/shard) | 2026-12-26 | `http://au7cl4uhmcu4m4ewlesyjvvobaenjaiutnccs4rv2qbooz5hvi7g4lad.onion/` |
+| [shiba](https://www.ransomlook.io/group/shiba) | 2026-12-26 | `http://shibaitobajtr6yctvrijfitnugfulkmprrqbmu2ysk3zyzx2ufe3yqd.onion/` |
+| [shinyhunters](https://www.ransomlook.io/group/shinyhunters) | 2026-12-26 | `http://shinyazvxkdfoqmpht7xyqo2xa2vlqzzalkqqmkfq3nsfbinmkukhjad.onion/` |
+| [silentvault](https://www.ransomlook.io/group/silentvault) | 2026-12-26 | `http://lnvpdjkv2bflmmotu3doqxhzks2m2svuiirdiizjfe7p3e5isfg4xqid.onion/` |
+| [space bears](https://www.ransomlook.io/group/space%20bears) | 2026-12-26 | `http://5butbkrljkaorg5maepuca25oma7eiwo6a2rlhvkblb4v6mf3ki2ovid.onion/` |
+| [spirals](https://www.ransomlook.io/group/spirals) | 2026-12-26 | `http://spiralstfe7rtbna7zlv6szdwmjvjszf2d64zkf6z5jykrwnw5jbgpyd.onion/` |
+| [storm](https://www.ransomlook.io/group/storm) | 2026-12-26 | `http://yqhecvqtdvq6p7duqcgw2qca77spbgakxcoibtx6zpvfshltsbbbhfqd.onion/` |
+| [sub-rosa](https://www.ransomlook.io/group/sub-rosa) | 2026-12-26 | `http://rosamujzs7nmgesuhdijcky3rksc5f7y5mlq6p7nv6cinse432vex3yd.onion/` |
+| [syntax](https://www.ransomlook.io/group/syntax) | 2026-12-26 | `http://syntaxun5qjrkctaalxhrlibiczo7nke5latuukggyqte2oy5iwpn7qd.onion/` |
+| [takahashi](https://www.ransomlook.io/group/takahashi) | 2026-12-26 | `http://h6eosgn6e2lcqwczsp4ktgww3uhmaqyylk75exsnhityjn6pcbd57sqd.onion/` |
+| [takeover](https://www.ransomlook.io/group/takeover) | 2026-12-26 | `http://takeovermbi5fpbyxgdda2pj2arpk4al6pw3syrmqs52c2pwtydt37ad.onion/` |
+| [team underground](https://www.ransomlook.io/group/team%20underground) | 2026-12-26 | `http://47glxkuxyayqrvugfumgsblrdagvrah7gttfscgzn56eyss5wg3uvmqd.onion/` |
+| [tempest](https://www.ransomlook.io/group/tempest) | 2026-12-26 | `http://kqbxsapxab55zxvxg5rlsb463tiudfxion722xl2jd4sxgi5lbueplqd.onion/` |
+| [termite](https://www.ransomlook.io/group/termite) | 2026-12-26 | `http://termiteuslbumdge2zmfmfcsrvmvsfe4gvyudc5j6cdnisnhtftvokid.onion/` |
+| [threatmarket](https://www.ransomlook.io/group/threatmarket) | 2026-12-26 | `http://hi6bo2aihmuzkaj6gi6sigmut5bcwvguqpma3hwxsjfbqsccnchmybid.onion/` |
+| [titan](https://www.ransomlook.io/group/titan) | 2026-12-26 | `http://x4bccxlsmjsxlnnf3ocvndlshgfkagzytpqmsjnlfykceumnw6i4hkqd.onion/leaked` |
 | [united legion](https://www.ransomlook.io/group/united%20legion) | 2026-12-19 | `http://torpje7g4vkxiqgc473dro7onbpkgmryhj6jd67anwy5jh7jknsjuzid.onion:88/` |
-| [ven0m](https://www.ransomlook.io/group/ven0m) | 2026-12-25 | `http://34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion/` |
-| [vexy](https://www.ransomlook.io/group/vexy) | 2026-12-25 | `http://vexytsr3chimdz6siwaqi2lvxxwfkxvffkpwyanr2llequ2hkm56jvqd.onion/` |
-| [vortex](https://www.ransomlook.io/group/vortex) | 2026-12-25 | `http://zyz6phauvraxghujxmecpwzlg34gtogybb4wzcmw6pvps5m2nzvsriid.onion/` |
-| [vulcan](https://www.ransomlook.io/group/vulcan) | 2026-12-25 | `http://dreadytofatroptsdj6io7l3xptbet6onoyno2yv7jicoxknyazubrad.onion/post/99fb65e2253ca3b34b83` |
-| [vypr](https://www.ransomlook.io/group/vypr) | 2026-12-25 | `http://ftvvwyigat4ysm4rqrs43pzijvcbali6zgc6ubvqtocwipzbdldgqlyd.onion/`<br>`http://vyprblogkhfdeyrzgrdnnsrxv2bbuchcirrykkzw6upu2r5bydn3c3yd.onion/api/v1/posts` |
-| [wallstreet](https://www.ransomlook.io/group/wallstreet) | 2026-12-25 | `http://4dwiv37h7hhuhjpvtn72hme4ylcv3qoe65arfc6mbweal7als6ma7pyd.onion/` |
-| [whitearmor](https://www.ransomlook.io/group/whitearmor) | 2026-12-25 | `http://whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad.onion/` |
-| [x corp](https://www.ransomlook.io/group/x%20corp) | 2026-12-24 | `http://xcorp6y4jbk7jc6gfsczja7m5zts6p5or65davaiqq2rctmxdolzvhqd.onion/` |
+| [ven0m](https://www.ransomlook.io/group/ven0m) | 2026-12-26 | `http://34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion/` |
+| [vexy](https://www.ransomlook.io/group/vexy) | 2026-12-26 | `http://vexytsr3chimdz6siwaqi2lvxxwfkxvffkpwyanr2llequ2hkm56jvqd.onion/` |
+| [vortex](https://www.ransomlook.io/group/vortex) | 2026-12-26 | `http://zyz6phauvraxghujxmecpwzlg34gtogybb4wzcmw6pvps5m2nzvsriid.onion/` |
+| [vulcan](https://www.ransomlook.io/group/vulcan) | 2026-12-26 | `http://dreadytofatroptsdj6io7l3xptbet6onoyno2yv7jicoxknyazubrad.onion/post/99fb65e2253ca3b34b83` |
+| [vypr](https://www.ransomlook.io/group/vypr) | 2026-12-26 | `http://ftvvwyigat4ysm4rqrs43pzijvcbali6zgc6ubvqtocwipzbdldgqlyd.onion/`<br>`http://vyprblogkhfdeyrzgrdnnsrxv2bbuchcirrykkzw6upu2r5bydn3c3yd.onion/api/v1/posts` |
+| [wallstreet](https://www.ransomlook.io/group/wallstreet) | 2026-12-26 | `http://4dwiv37h7hhuhjpvtn72hme4ylcv3qoe65arfc6mbweal7als6ma7pyd.onion/` |
+| [whitearmor](https://www.ransomlook.io/group/whitearmor) | 2026-12-26 | `http://whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad.onion/` |
+| [x corp](https://www.ransomlook.io/group/x%20corp) | 2026-12-26 | `http://xcorp6y4jbk7jc6gfsczja7m5zts6p5or65davaiqq2rctmxdolzvhqd.onion/` |
 <!-- list:end -->
 
 ## Version 1
